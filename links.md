@@ -13,13 +13,17 @@ EURO euro-online.org
 ENOG  
 ICAPS icaps-conference@googlegroups.com  
 GDR ROD https://gdrrod.grenoble-inp.fr/  
-GDR RADIA  
+GDR RADIA https://gdr-radia.cnrs.fr/  
 GDR Robotique  
 GDR MAC  
 GDR ISIS  
+GDR MADICS  
+Réseau thématique MAthématiques de l’Imagerie, Apprentissage et GEométrie Stochastique https://rt-maiages.math.cnrs.fr/  
 SSFAM  
 DEVLOG  
 SIF  
 AFIA  
 ROADEF  
+machine.learning@math.univ-toulouse.fr
+ROAD-T
 
