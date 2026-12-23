@@ -54,8 +54,8 @@ In no particular order.
     <td style="text-align: center;"><img src="/assets/images/mobile_manipulator.svg" alt="Illustration of a mobile manipulator" height="100"></td>
     <td>
 <b>Robot learning from egocentric video</b><br/>
-ML<br/>
-Partner: Hub
+ML, Robotics<br/>
+Partner: [Hub](https://hub.xyz/)
     </td>
   </tr>
   <tr>
