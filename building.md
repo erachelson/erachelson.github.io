@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Building
+description: Research communities, educational programmes, events and teams I helped create.
 ---
 # Building things with people
 

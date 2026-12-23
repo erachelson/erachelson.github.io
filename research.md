@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Research
+description: The questions I keep coming back to in reinforcement learning, machine learning and optimization.
 ---
 # Research
 

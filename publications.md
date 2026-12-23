@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Publications and CV
+description: Selected publications and CVs.
 redirect_from:
   - /details
   - /details.html

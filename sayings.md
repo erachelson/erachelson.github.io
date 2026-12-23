@@ -1,3 +1,6 @@
+---
+published: false
+---
 ## Sayings
 
 I like sayings. Some of them are from me, and have really been action guides for me. Some have been gathered here and there, and resonated in me or made me laugh.

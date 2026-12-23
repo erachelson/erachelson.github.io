@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Projects
+description: From autonomous gliders and satellites to power networks, autopilots and robots.
 redirect_from:
   - /applications
   - /applications.html
