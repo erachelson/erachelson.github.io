@@ -37,6 +37,14 @@ Many organisations solve similar optimization problems day after day. It seems a
 - [A Markov decision process for variable selection in Branch & Bound](https://arxiv.org/abs/2510.19348) (NeurIPS 2025): teaching a solver to make better choices.
 - [Planning in Branch-and-Bound](https://abfariah.github.io/publication/planbb) (AAAI 2026): letting it learn how its own search unfolds, so it can think ahead.
 
+### Can a model that has seen the world learn to act in it?
+
+We often train agents from scratch, one problem at a time. Foundation models suggest another route: start from a model that already knows something about images, language or motion, and teach it to act.
+
+World-action models intrigue me most: they learn to predict what comes next, and use that to decide. For a reinforcement learning researcher, that's a familiar idea at a new scale. Does it hold beyond robots, for a wing in turbulent air, say? I'd love to find out.
+
+- [Learning abstract world models with a group-structured latent space](https://arxiv.org/abs/2506.01529) (preprint, 2025): building known symmetries into what an agent learns about its world.
+
 ---
 
 More papers on the [publications page](/publications).
