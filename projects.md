@@ -55,7 +55,7 @@ In no particular order.
     <td>
 <b>Robot learning from egocentric video</b><br/>
 ML, Robotics<br/>
-Partner: [Hub](https://hub.xyz/)
+Partner: <a href="https://hub.xyz/">Hub</a>
     </td>
   </tr>
   <tr>
