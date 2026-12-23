@@ -90,3 +90,13 @@ section {
     color:#444;
   }
 }
+
+/* Sidebar menu and portrait */
+nav .current { font-weight:bold; }
+header p.profiles { font-size:13px; }
+
+@media print, screen and (max-width: 960px) {
+  header { padding-right:0; }
+  .portrait { max-width:160px; }
+  nav p.view { display:inline-block; margin:0 18px 8px 0; }
+}

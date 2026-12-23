@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" role="img" aria-label="Illustration of a mobile manipulator reaching for a cup on a table">
+<rect width="300" height="200" fill="#dfe9ef"/><rect y="160" width="300" height="40" fill="#b9c8d1"/>
+<ellipse cx="92" cy="177" rx="66" ry="6" fill="#93a5b0"/><ellipse cx="246" cy="177" rx="44" ry="4" fill="#a5b6c0"/>
+<g fill="#8a6b4f"><rect x="204" y="112" width="86" height="7" rx="2"/><rect x="212" y="119" width="6" height="57"/><rect x="276" y="119" width="6" height="57"/></g>
+<path d="M238 90h20l-3 22h-14z" fill="#d9663b"/><path d="M257 94q10 1 8 8t-10 5" fill="none" stroke="#d9663b" stroke-width="3"/>
+<rect x="36" y="132" width="112" height="32" rx="9" fill="#33475b"/><rect x="36" y="141" width="112" height="5" fill="#267cb9"/>
+<g fill="#1d2833"><circle cx="60" cy="165" r="12"/><circle cx="124" cy="165" r="12"/></g><g fill="#8fa3b3"><circle cx="60" cy="165" r="5"/><circle cx="124" cy="165" r="5"/></g>
+<rect x="46" y="62" width="9" height="71" fill="#5d7285"/><rect x="36" y="46" width="34" height="19" rx="5" fill="#33475b"/><circle cx="61" cy="55" r="5" fill="#7cc4ee"/>
+<rect x="92" y="118" width="34" height="16" rx="4" fill="#5d7285"/>
+<g fill="none" stroke-linecap="round"><path d="M109 116L124 62L188 58L213 92" stroke="#5d7285" stroke-width="15" stroke-linejoin="round"/><path d="M109 116L124 62L188 58L213 92" stroke="#f4f7f9" stroke-width="11" stroke-linejoin="round"/></g>
+<g fill="#267cb9"><circle cx="109" cy="116" r="8"/><circle cx="124" cy="62" r="8"/><circle cx="188" cy="58" r="7"/></g>
+<g stroke="#33475b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M212 92l8 5M220 97l5-11h14M220 97l4 13h15"/></g>
+</svg>

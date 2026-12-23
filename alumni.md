@@ -1,3 +1,7 @@
+---
+layout: default
+title: Alumni
+---
 # PhD students I (co-)supervised (and graduation year)
 Ankit Chiplunkar (2016)  
 Erwan Lecarpentier (2020)  

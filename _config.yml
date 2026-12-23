@@ -3,17 +3,15 @@ title: Emmanuel Rachelson
 show_downloads: false
 url: "https://erachelson.github.io"
 gscholar_url: "https://scholar.google.fr/citations?user=KtG9BSgAAAAJ&hl=en"
-sureli_url: "https://sureli.isae-supaero.fr"
-isae_url: "https://pagespro.isae-supaero.fr/emmanuel-rachelson/"
 logo: assets/images/emmanuel-rachelson.jpg
-isae_logo: assets/images/isae.ico
-sureli_logo: assets/images/sureli.ico
-aniti_logo: assets/images/aniti.jpg
-sdd_logo: assets/images/sdd.ico
-mva_logo: assets/images/mva2.ico
-edf_logo: assets/images/edf.ico
 github_logo: assets/images/octocat.png
-edmitt_logo: assets/images/edmitt.ico
+linkedin_url: "https://www.linkedin.com/in/emmanuelrachelson/"
+nav:
+  - {title: Research, url: /research}
+  - {title: Projects, url: /projects}
+  - {title: Building, url: /building}
+  - {title: Publications & CV, url: /publications}
 plugins:
+  - jekyll-redirect-from
   - jekyll-sitemap
   - jemoji
