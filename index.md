@@ -1,7 +1,7 @@
 ---
 layout: default
 description: Researcher in reinforcement learning, machine learning and optimization. I build algorithms, teams and research communities.
-image: /assets/images/emmanuel-rachelson.jpg
+image: /assets/images/emmanuel-rachelson-ewrl.jpg
 ---
 I like to understand how learning and optimization really work: why algorithms succeed, when they generalize, and what breaks them.
 
